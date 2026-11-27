@@ -17,7 +17,6 @@
 
 Sou **arquiteto de soluções** com formação em análise de sistemas e várias pós-graduações. Tenho bagagem sólida em backend e sistemas distribuídos, e hoje levo essa base para **Machine Learning Engineering** e **IA aplicada**: tirar modelos e agentes do notebook e colocá-los em produção, com arquitetura, observabilidade e qualidade de engenharia.
 
-Estou **estudando e praticando Machine Learning Engineering**.
 
 ## 🎯 Foco
 
